@@ -29,4 +29,5 @@ Submit the assignment using the cloudNativeDeveloperRest gradle task. It require
 cd ~/workspace/assignment-submission
 ./gradlew cloudNativeDeveloperRest -PserverUrl=https://pal-tracker-jitender-singh.apps.evans.pal.pivotal.io/
 
-
+cd ~/workspace/assignment-submission
+./gradlew cloudNativeDeveloperDatabaseMigrations -PserverUrl=https://pal-tracker-jitender-singh.apps.evans.pal.pivotal.io/
