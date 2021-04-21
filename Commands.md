@@ -148,6 +148,37 @@ curl -v localhost:8080/time-entries
    63  curl -v -XDELETE -H"Content-Type: application/json" https://pal-tracker-jitender-singh.apps.evans.pal.pivotal.io/time-entries/1
    64  history
 ubuntu@ip-172-31-85-126:~/workspace/pal-tracker$ 
+65  cf create-service p.mysql db-small tracker-database
+   66  cf services
+   67  cf bind-service --help
+   68  cf markeetplace
+   69  cf marketplace
+   70  cf services
+   71  cf service tracker-database
+   72  mysql -uroot < databases/tracker/create_databases.sql
+   73  flyway -url="jdbc:mysql://localhost:3306/tracker_dev" -locations=filesystem:databases/tracker clean migrate
+   74  flyway -url="jdbc:mysql://localhost:3306/tracker_test" -locations=filesystem:databases/tracker clean migrate
+   75  mysql -u tracker
+   76  show tables;
+   77  show tables
+   78  show table
+   79  mysql -u tracker
+   80  mysql -uroot < databases/tracker/create_databases.sql
+   81  flyway -url="jdbc:mysql://localhost:3306/tracker_dev" -locations=filesystem:databases/tracker clean migrate
+   82  flyway -url="jdbc:mysql://localhost:3306/tracker_test" -locations=filesystem:databases/tracker clean migrate
+   83  mysql -u tracker
+   84  mysql -uroot < databases/tracker/create_databases.sql
+   85  flyway -url="jdbc:mysql://localhost:3306/tracker_dev" -locations=filesystem:databases/tracker clean migrate
+   86  flyway -url="jdbc:mysql://localhost:3306/tracker_test" -locations=filesystem:databases/tracker clean migrate
+   87  mysql -u tracker
+   88  cf bind-service ==help
+   89  cf service
+   90  cf services
+   91  cf bid-service pal-tracker tracker-database
+   92  cf bind-service pal-tracker tracker-database
+   93  cf env pal-tracker
+   94  history
+
 
 
 
