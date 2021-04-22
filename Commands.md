@@ -81,6 +81,9 @@ cd ~/workspace/assignment-submission
 
 docker run -i -t --rm -e DURATION=300 -e NUM_USERS=10 -e REQUESTS_PER_SECOND=5 -e URL=https://pal-tracker-jitender-singh.apps.evans.pal.pivotal.io  pivotaleducation/loadtest
 
+cd ~/workspace/assignment-submission
+./gradlew cloudNativeDeveloperScaling -PserverUrl=https://pal-tracker-jitender-singh.apps.evans.pal.pivotal.io
+
 ---------------------------------------------------------------
 ubuntu@ip-172-31-85-126:~/workspace/pal-tracker$ history
     1  cd ..
