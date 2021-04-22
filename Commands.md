@@ -74,6 +74,8 @@ cf logs pal-tracker --recent
    72  cd ~/workspace/assignment-submission
    73  ./gradlew cloudNativeDeveloperRest -PserverUrl=https://pal-tracker-jitender-singh.apps.evans.pal.pivotal.io/
    74  history
+cd ~/workspace/assignment-submission
+./gradlew cloudNativeDeveloperDatabaseAccess -PserverUrl=https://https://pal-tracker-jitender-singh.apps.evans.pal.pivotal.io/
 
 ---------------------------------------------------------------
 ubuntu@ip-172-31-85-126:~/workspace/pal-tracker$ history
