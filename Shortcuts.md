@@ -26,3 +26,7 @@ Keyboard shortcut keys within the VDI provided IntelliJ
                 you might have to set it yourself manually)
   - CTRL+SHIFT+' (Maximize/minimize tool window:
                 you might have to set it yourself manually) 
+
+In order to see the git  tags in the reverse order of the check-in, you can use "git lola" as following:
+git config --global alias.lola "log --graph --decorate --pretty=oneline --abbrev-commit --all"
+git lola
